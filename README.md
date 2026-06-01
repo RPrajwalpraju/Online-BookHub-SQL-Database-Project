@@ -95,7 +95,7 @@ Contains transaction details:
 
 ---
 
-## Data Types Used
+## Data Types 
 
 ## Operators Used
 
@@ -109,15 +109,7 @@ Contains transaction details:
 
 ## Functions Used
 
-Functions Used
-
-Aggregate Functions
-
-Conditional Functions
-
-Window Functions
-
-Join Operations
+Aggregate Functions, Conditional Functions, Window Functions, Join Operations
 
 ---
 
@@ -235,5 +227,5 @@ and helps monitor inventory availability after sales.
 
 This project improved my understanding of SQL database design, joins, aggregation, data analysis techniques, and solving business problems using structured datasets.
 
-## Further Query
+**Further Query**
 rpraju184@gmail.com
