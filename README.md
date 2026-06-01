@@ -73,24 +73,6 @@ Contains transaction details:
 
 ## SQL Concepts Used
 
-Functions Used
-
-Aggregate Functions
-- SUM()
-- AVG()
-- COUNT()
-
-Conditional Functions
-- CASE
-- COALESCE()
-
-Window Functions
-- ROW_NUMBER()
-- RANK()
-
-Join Operations
-- INNER JOIN
-- LEFT JOIN
 ### SQL Command Types
 
 **DDL (Data Definition Language)**
@@ -115,56 +97,27 @@ Join Operations
 
 ## Data Types Used
 
-* SERIAL
-* VARCHAR
-* INT
-* NUMERIC
-* DATE
-
----
-
 ## Operators Used
 
 ### Comparison Operators
 
-* =
-* >
-* > =
-
 ### Logical Operators
 
-* AND
-* OR
-
 ### Other Operators
-
-* BETWEEN
-* IN
-* DISTINCT
 
 ---
 
 ## Functions Used
 
-### Aggregate Functions
+Functions Used
 
-* SUM()
-* AVG()
-* COUNT()
+Aggregate Functions
 
-### Null Handling Function
+Conditional Functions
 
-* COALESCE()
+Window Functions
 
-### Sorting and Limiting
-
-* ORDER BY
-* LIMIT
-
-### Join Operations
-
-* INNER JOIN
-* LEFT JOIN
+Join Operations
 
 ---
 
@@ -270,11 +223,9 @@ and helps monitor inventory availability after sales.
 
 ## Future Improvements
 
-* Add Window Functions
 * Add Stored Procedures
 * Add Views
 * Create Triggers
-* Create indexes for optimization
 * Build Power BI dashboard using this dataset
 * Connect SQL database directly with visualization tools
 
@@ -283,3 +234,6 @@ and helps monitor inventory availability after sales.
 ## Project Outcome
 
 This project improved my understanding of SQL database design, joins, aggregation, data analysis techniques, and solving business problems using structured datasets.
+
+## Further Query
+rpraju184@gmail.com
